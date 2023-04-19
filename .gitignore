@@ -1,3 +1,4 @@
+.noverify
 .DS_Store
 geckodriver.log
 .idea/
